@@ -8,27 +8,44 @@
   
   <title>Frontend Mentor | Blog preview card</title>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
+  <!-- Connect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>    
+  
+  <!-- Load Figtree (Weights: Light 300 to Black 900, including Italics) -->
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;800&display=swap" rel="stylesheet">
+    
+  <!-- Link Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
 </head>
 <body>
+  <main class="content">
+    <article class="card-container">
+      <img id="illustration" src="assets/images/illustration-article.svg" alt="Abstract illustration for the article">
+      <p class="bg-yellow extra-bold no-margin">Learning</p>
 
-  Learning
+      <p class="date bold no-margin">Published 21 Dec 2023</p>
 
-  Published 21 Dec 2023
+      <h1 class="extra-bold no-margin">HTML & CSS foundations</h1>
 
-  HTML & CSS foundations
-
-  These languages are the backbone of every website, defining structure, content, and presentation.
-
-  Greg Hooper
-  
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </footer>
+      <p class="explanation no-margin">
+        These languages are the backbone of every website, defining structure, content, and presentation.
+      </p>
+      <div class="icon-container no-margin">
+        <img id="author-icon" src="assets/images/image-avatar.webp" alt="Greg Hooper">
+        <p class="author extra-bold no-margin">
+          Greg Hooper
+        </p>
+      </div>
+    </article>
+  </main>
+  <div class="footer bold">
+    <footer class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+      Coded by <a href="#">Hsu Tint Tae</a>.
+    </footer>
+  </div>
 </body>
 </html>
+
