@@ -91,6 +91,10 @@ h1 {
     gap: 16px;
 }
 
+.card-container:hover {
+    cursor: pointer;
+}
+
 .icon-container {
     display: flex;
     justify-content: flex-start;

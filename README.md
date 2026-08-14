@@ -28,20 +28,20 @@ I built this project using HTML and CSS to practice creating a responsive card l
 Users should be able to:
 
 * View the optimal layout depending on their device's screen size
-* See hover and focus states for interactive elements
+* Structuring a page with semantic HTML
 
 ### Screenshot
 
-![Screenshot of my Blog Preview Card solution](./screenshot.jpg)
+![Screenshot of my Blog Preview Card solution](Solution-Screenshot.png)
 
 ### Links
 
-* Solution URL: [Add your Frontend Mentor solution URL here](YOUR_FRONTEND_MENTOR_SOLUTION_URL)
-* Live Site URL: [Add your live site URL here](YOUR_LIVE_SITE_URL)
+* Solution URL: [https://www.frontendmentor.io/solutions/blog-preview-card-using-flexbox-uOdDtRVt7Q]
+* Live Site URL: [https://hsu525.github.io/FM-lesson-blog-preview-card/]
 
 ## My process
 
-I write css part by part starting from Reset, Base Styles, Main Layout and Footer.
+I write CSS part by part starting from Reset, Base Styles, Main Layout and Footer.
 
 ### Built with
 
@@ -96,7 +96,7 @@ For my next projects, I want to continue improving my:
 * CSS positioning and spacing
 * JavaScript skills as I continue moving toward front-end development
 
-I also want to become more comfortable building projects independently.
+I also want to become more comfortable building projects using @media.
 
 ### Useful resources
 
